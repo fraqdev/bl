@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fraqshares — Fractional Real Estate &amp; Business Ownership</title>
+  <meta name="description" content="Fraqshares lets you buy, sell, and own shares in real estate and businesses. Diversify with income and growth potential without the hands-on work of managing property." />
+  <meta name="keywords" content="Fraqshares, fractional real estate, fractional ownership, real estate investing Nigeria, property shares, diaspora investment, invest in African real estate" />
+  <meta name="author" content="Fraqtech Global Limited" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fraqshares — Own a share. Expand your possibilities." />
+  <meta property="og:description" content="Buy, sell, and own shares in real estate and businesses with Fraqshares." />
+  <meta property="og:url" content="https://fraqshares.com" />
+  <meta property="og:site_name" content="Fraqshares" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fraqshares — Fractional Real Estate Ownership" />
+  <meta name="twitter:description" content="Buy, sell, and own shares in real estate and businesses." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Fraqshares",
+    "legalName": "Fraqtech Global Limited",
+    "url": "https://fraqshares.com",
+    "description": "A platform to buy, sell, and own shares in real estate and businesses.",
+    "slogan": "Own a share. Expand your possibilities."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #121821;
+      --border: #1f2a37;
+      --text: #e6edf3;
+      --muted: #9aa7b4;
+      --accent: #22c55e;
+      --accent-ink: #052e14;
+      --max: 960px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+    header.site {
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0;
+      background: rgba(11, 15, 20, 0.9);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    header.site .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+    .brand span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+
+    .hero { padding: 5.5rem 0 4rem; }
+    .eyebrow {
+      display: inline-block; font-size: 0.8rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--accent); margin-bottom: 1rem;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.12; letter-spacing: -0.02em; max-width: 18ch; }
+    .lede { color: var(--muted); font-size: 1.15rem; max-width: 60ch; margin: 1.25rem 0 2rem; }
+    .cta { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 0.8rem 1.25rem; border-radius: 10px;
+      font-weight: 600; text-decoration: none; font-size: 0.98rem;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); }
+    .btn-ghost:hover { border-color: var(--muted); }
+
+    section { padding: 3.5rem 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.75rem; letter-spacing: -0.015em; margin-bottom: 1rem; }
+    h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    p + p { margin-top: 1rem; }
+    .muted { color: var(--muted); }
+
+    .grid { display: grid; gap: 1rem; margin-top: 1.75rem; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 1.4rem;
+    }
+    .card p { color: var(--muted); font-size: 0.97rem; }
+
+    ol.steps { list-style: none; counter-reset: step; margin-top: 1.75rem; display: grid; gap: 1rem; }
+    ol.steps li {
+      counter-increment: step; position: relative;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 1.25rem 1.25rem 1.25rem 4rem;
+    }
+    ol.steps li::before {
+      content: counter(step);
+      position: absolute; left: 1.25rem; top: 1.2rem;
+      width: 2rem; height: 2rem; border-radius: 50%;
+      background: var(--accent); color: var(--accent-ink);
+      font-weight: 700; display: grid; place-items: center; font-size: 0.95rem;
+    }
+    ol.steps li p { color: var(--muted); font-size: 0.97rem; }
+
+    details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1rem 1.25rem; margin-top: 0.75rem;
+    }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--muted); margin-top: 0.75rem; }
+
+    ul.links { list-style: none; margin-top: 1.25rem; display: grid; gap: 0.6rem; }
+    ul.links li { padding-left: 1.25rem; position: relative; }
+    ul.links li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
+
+    .notice { font-size: 0.88rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; font-size: 0.9rem; color: var(--muted); }
+    footer .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+
+    @media (max-width: 600px) {
+      nav { display: none; }
+      .hero { padding: 3.5rem 0 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="https://fraqshares.com">Fraq<span>shares</span></a>
+      <nav aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#links">Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <span class="eyebrow">Fractional ownership, simplified</span>
+      <h1>Own a share. Expand your possibilities.</h1>
+      <p class="lede">
+        Fraqshares is a platform to buy, sell, and own shares in real estate and businesses.
+        Build a diversified portfolio with income and growth potential, without the cost,
+        paperwork, and hands-on management of owning a whole property yourself.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://app.fraqshares.com">Get started</a>
+        <a class="btn btn-ghost" href="https://fraqshares.com">Visit fraqshares.com</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>What is Fraqshares?</h2>
+        <p>
+          <a href="https://fraqshares.com">Fractional Real Estate Ownership Platform</a> —
+          Fraqshares splits high-value assets into affordable shares so more people can own a piece of them.
+          Instead of saving for years to buy a full property, you can buy into vetted real estate and
+          businesses one share at a time and grow your holdings as your budget allows.
+        </p>
+        <p>
+          Fraqshares is built for people who want real-asset exposure without becoming landlords,
+          especially diaspora professionals who want to invest back home but can't be on the ground
+          to manage a property. The platform is operated by Fraqtech Global Limited and is currently
+          in public beta.
+        </p>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Lower entry point</h3>
+            <p>Own a fraction of a property or business instead of carrying the full purchase price.</p>
+          </div>
+          <div class="card">
+            <h3>Diversification</h3>
+            <p>Spread your capital across multiple assets and locations rather than tying it all to one.</p>
+          </div>
+          <div class="card">
+            <h3>Hands-off ownership</h3>
+            <p>Tenants, maintenance, and day-to-day management are handled for you.</p>
+          </div>
+          <div class="card">
+            <h3>Income &amp; growth potential</h3>
+            <p>Shares in income-generating assets can earn you a portion of returns alongside potential appreciation.</p>
+          </div>
+          <div class="card">
+            <h3>Real estate and businesses</h3>
+            <p>Listings cover both property and business opportunities, all in one place.</p>
+          </div>
+          <div class="card">
+            <h3>Built for remote investors</h3>
+            <p>Browse, fund, and manage everything from your phone or browser, wherever you live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="muted">From sign-up to ownership in a few steps.</p>
+        <ol class="steps">
+          <li>
+            <h3>Create your account</h3>
+            <p>Sign up at <a href="https://app.fraqshares.com">app.fraqshares.com</a> and complete verification.</p>
+          </li>
+          <li>
+            <h3>Fund your wallet</h3>
+            <p>Add money to your Fraqshares wallet so you're ready to invest when a listing catches your eye.</p>
+          </li>
+          <li>
+            <h3>Browse listings</h3>
+            <p>Review available properties and businesses, their details, and the number of shares on offer.</p>
+          </li>
+          <li>
+            <h3>Buy shares</h3>
+            <p>Choose how many shares to buy. Your ownership is recorded and tracked in your portfolio.</p>
+          </li>
+          <li>
+            <h3>Track and grow</h3>
+            <p>Follow your holdings, receive updates on new listings, and keep building your portfolio over time.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="why-fractional">
+      <div class="wrap">
+        <h2>Why fractional real estate?</h2>
+        <p>
+          Real estate has long been one of the most reliable ways to build wealth, but the barrier to
+          entry is high: large down payments, legal fees, property management, and the time it takes to
+          find a good deal. Fractional ownership lowers those barriers by letting many investors share
+          ownership of a single asset.
+        </p>
+        <p>
+          For property owners and businesses, it opens a new way to raise capital from a broad base of
+          investors. For investors, it turns an all-or-nothing purchase into a flexible, incremental one.
+          <a href="https://fraqshares.com">Fraqshares</a> brings both sides together on one platform.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+
+        <details>
+          <summary>What can I invest in on Fraqshares?</summary>
+          <p>Shares in real estate and in businesses listed on the platform. Each listing shows its details and the shares available.</p>
+        </details>
+        <details>
+          <summary>Who can use Fraqshares right now?</summary>
+          <p>Fraqshares is in public beta and is currently open to investors in Nigeria. Availability in more markets is planned.</p>
+        </details>
+        <details>
+          <summary>Do I have to manage the property?</summary>
+          <p>No. Fractional owners don't deal with tenants or maintenance. That's the point of owning a share rather than the whole asset.</p>
+        </details>
+        <details>
+          <summary>Can I list my property or business?</summary>
+          <p>Yes. Fraqshares works with property owners and businesses looking to raise capital through fractional ownership. Visit <a href="https://fraqshares.com">fraqshares.com</a> to get in touch.</p>
+        </details>
+        <details>
+          <summary>Where do I sign up?</summary>
+          <p>Go to <a href="https://app.fraqshares.com">app.fraqshares.com</a> to create your account.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="links">
+      <div class="wrap">
+        <h2>Links</h2>
+        <ul class="links">
+          <li><a href="https://fraqshares.com">Fraqshares — Fractional Real Estate Ownership Platform</a></li>
+          <li><a href="https://app.fraqshares.com">Fraqshares Web App — sign up or log in</a></li>
+          <li><a href="https://fraqshares.com">Invest in real estate and businesses with Fraqshares</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="notice">
+          All investments carry risk, including the possible loss of capital. Past performance does not
+          guarantee future results, and returns on real estate and business investments are not guaranteed.
+          Nothing on this page is financial advice. Review each listing carefully and consider seeking
+          independent advice before investing.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap row">
+      <span>&copy; 2026 Fraqtech Global Limited. Fraqshares is a product of Fraqtech Global Limited.</span>
+      <a href="https://fraqshares.com">fraqshares.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
